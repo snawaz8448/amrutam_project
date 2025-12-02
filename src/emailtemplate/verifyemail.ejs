@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Verify Your Email - <%= appName %></title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #ffffff;
+      font-family: 'Segoe UI', sans-serif;
+      color: #222;
+    }
+    .container {
+      max-width: 500px;
+      margin: 40px auto;
+      background-color: #ffffff;
+      padding: 40px 30px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 0 8px rgba(0, 0, 0, 0.06);
+    }
+    .icon {
+      font-size: 50px;
+      margin-bottom: 20px;
+    }
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #222;
+      margin-bottom: 10px;
+    }
+    h2 {
+      font-size: 22px;
+      margin-bottom: 15px;
+    }
+    p {
+      font-size: 15px;
+      color: #444;
+      margin-bottom: 25px;
+      line-height: 1.5;
+    }
+    .btn {
+      display: inline-block;
+      background-color: #007bff;
+      color: #fff !important;
+      text-decoration: none;
+      padding: 12px 25px;
+      border-radius: 25px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    .footer {
+      margin-top: 40px;
+      font-size: 12px;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="icon">📩</div>
+    <div class="logo"><%= appName %></div>
+    <h2>Verify your email address</h2>
+    <p>
+      Thanks for signing up with <%= appName %>! To get started, please verify your email by clicking the button below.
+    </p>
+    <a href="<%= verificationUrl %>" class="btn">Verify My Email</a>
+    <p>
+      If you didn’t sign up with us, you can safely ignore this email.
+    </p>
+    <div class="footer">
+      Need help? Just reply to this email or contact <%= supportEmail %>.
+    </div>
+  </div>
+</body>
+</html>

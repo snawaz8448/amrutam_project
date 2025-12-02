@@ -1,0 +1,46 @@
+{
+  "name": "amrutam_project",
+  "version": "1.0.0",
+  "description": "amrutam backen platform",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/snawaz8448/amrutam_project.git"
+  },
+  "keywords": [
+    "amrutam"
+  ],
+  "author": "Er Shahnawaz",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/snawaz8448/amrutam_project/issues"
+  },
+  "homepage": "https://github.com/snawaz8448/amrutam_project#readme",
+  "dependencies": {
+    "aws-sdk": "^2.1692.0",
+    "bcryptjs": "^3.0.2",
+    "body-parser": "^2.2.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "express-session": "^1.18.1",
+    "google-auth-library": "^10.2.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.14.2",
+    "nodemailer": "^6.10.0",
+    "puppeteer": "^24.31.0",
+    "sequelize": "^6.37.7",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/crypto-js": "^4.2.2",
+    "nodemon": "^3.1.9"
+  }
+}
